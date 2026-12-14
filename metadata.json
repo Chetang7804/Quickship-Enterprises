@@ -1,0 +1,6 @@
+{
+  "name": "QuickShip Enterprises — Hassle Free Shipping",
+  "description": "Smart shipping intelligence, multi-courier rate calculator, shipment tracking, and merchant/admin logistics workspaces for QuickShip Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
