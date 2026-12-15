@@ -14,7 +14,6 @@ import {
   ABOUT_PAGE,
   IMAGES,
   PageRoute,
-  PARTNER_COURIERS,
   SITE_INFO,
   STATS,
 } from '../data/quickshipData';
@@ -299,15 +298,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                   <div className="text-xs text-slate-600">Satisfied Clients</div>
                 </div>
               </div>
-            </div>
-
-            <div className="pt-2 flex flex-wrap items-center gap-6 text-sm font-bold text-violet-900">
-              <span className="text-xs font-semibold text-slate-500">
-                Carrier Partners:
-              </span>
-              {PARTNER_COURIERS.map((p) => (
-                <span key={p.name}>{p.name}</span>
-              ))}
             </div>
           </div>
         </div>

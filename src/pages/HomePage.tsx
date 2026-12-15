@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import {
   ArrowRight,
+  Box,
   Calculator,
   Check,
   Clock,
@@ -77,29 +78,21 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-24 lg:pt-20 lg:pb-28">
           <div className="max-w-2xl space-y-6">
             <div className="flex items-center gap-2 text-xs font-semibold text-violet-700 tracking-wide">
-              <span>Fast</span>
+              <span>Domestic Shipping</span>
               <span aria-hidden="true">·</span>
-              <span>Reliable</span>
+              <span>International Shipping</span>
               <span aria-hidden="true">·</span>
-              <span>Global</span>
+              <span>B2B Courier</span>
               <span aria-hidden="true">·</span>
-              <span>{SITE_INFO.tagline}</span>
+              <span>E-commerce Shipping</span>
             </div>
 
             <h1 className="font-display text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#1E0B3B] leading-[1.08]">
-              Smart Shipping Intelligence for Smarter Brands
+              Reliable Shipping Solutions for Growing Businesses
             </h1>
 
             <p className="max-w-xl text-base sm:text-lg leading-relaxed text-slate-700">
-              Your trusted logistics partner for global and domestic shipping across{' '}
-              <span className="font-semibold text-[#1E0B3B] tabular-nums">
-                29,000+
-              </span>{' '}
-              pin codes and{' '}
-              <span className="font-semibold text-[#1E0B3B] tabular-nums">
-                220
-              </span>{' '}
-              countries. Delivering trust, every mile.
+              Simplify your domestic, international and e-commerce shipping with QuickShip Enterprises. We help businesses and online sellers manage their courier requirements with practical logistics solutions.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 pt-1">
@@ -581,16 +574,23 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     Compare rates &amp; transit times across leading courier partners
                   </p>
                 </div>
-                <div className="flex flex-wrap items-center gap-6">
-                  {PARTNER_COURIERS.map((partner) => (
-                    <div key={partner.name} className="text-left">
-                      <div className="font-display text-sm font-bold text-violet-900">
-                        {partner.name}
-                      </div>
-                      <div className="text-[11px] text-slate-500">{partner.tag}</div>
-                    </div>
-                  ))}
-                </div>
+                
+                <div className="homepage-partner-marquee">
+                  <div className="homepage-partner-track">
+                    {[...PARTNER_COURIERS, ...PARTNER_COURIERS].map(
+                      (partner, index) => (
+                      <div className="homepage-partner-item" key={index}>
+                        <img
+                        src={new URL(`../assets/images/partners/${partner.name.toLowerCase().replaceAll(" ", "-")}.png`, import.meta.url).href}
+                        alt={partner.name}
+                        />
+                          </div>
+                          )
+                          )}
+                          </div>
+                        </div>
+
+
               </div>
             </div>
           </div>

@@ -200,24 +200,24 @@ export const DATA_POWER = {
     'Harnessing Data Power and Seamless API Integration to Boost Your Conversion Rate',
   items: [
     {
-      icon: 'refresh',
-      title: 'Reduce RTO losses',
-      text: 'Quick Ship reduces RTO by 30% helping you to make more profit from every shipment',
+      icon: 'Box',
+      title: 'Multiple Shipping Solutions',
+      text: 'Domestic, international and business courier services.',
     },
     {
-      icon: 'wallet',
-      title: 'Reduce shipping cost',
-      text: 'Our AI and ML models analyze 50+ parameters to and suggest couriers which reduce cost.',
+      icon: 'Truck',
+      title: 'Courier Service Coordination',
+      text: 'Shipping support for businesses and e-commerce sellers.',
     },
     {
       icon: 'clock',
-      title: 'Deliver within hours',
-      text: 'Quick Ship has the widest network of warehouses across India ensuring your orders are fulfilled within hours',
+      title: 'Business Shipping Support',
+      text: 'Solutions for B2B and bulk shipping requirements.',
     },
     {
       icon: 'plug',
-      title: 'Start shipping within seconds',
-      text: 'One click integration with 50+ leading eCommerce platforms and marketplaces.',
+      title: 'Customer Assistance',
+      text: 'Get assistance for shipping enquiries and service-related questions.',
     },
   ],
 };
@@ -383,10 +383,13 @@ export const SERVICE_CARDS = [
 ];
 
 export const PARTNER_COURIERS = [
-  { name: 'Delhivery', performance: 96, tag: 'Pan-India Express' },
-  { name: 'Blue Dart', performance: 93, tag: 'Priority Air' },
-  { name: 'Ecom Express', performance: 90, tag: 'E-Commerce Specialist' },
-  { name: 'Xpressbees', performance: 91, tag: 'Cost-Effective Surface' },
+  { name: 'Delhivery' },
+  { name: 'Ecom-Express'},
+  { name: 'FedEx'},
+  { name: 'DHL'},
+  { name: 'Blue-Dart'},
+  { name: 'Ekart'},
+  { name: 'UPS'},
 ];
 
 export interface CourierRateOption {

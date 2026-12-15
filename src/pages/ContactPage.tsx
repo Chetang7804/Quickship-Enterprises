@@ -60,22 +60,78 @@ export function ContactPage({ onNavigate }: ContactPageProps) {
           {/* Left Column: Send us a Message + Business Hours */}
           <div className="lg:col-span-7 space-y-6">
             <div className="rounded-2xl border border-violet-200/80 bg-white p-6 sm:p-8 shadow-sm">
-              <div className="mb-6 space-y-1">
-                <span className="text-xs font-bold tracking-wide text-violet-700">
-                  Any Question? Write Down And Send Us
-                </span>
+              <div className="mb-6 space-y-2">
                 <h2 className="font-display text-2xl font-extrabold text-[#1E0B3B]">
-                  Send us a Message
+                  Let's Get Your Shipping Started!
                 </h2>
+                <p className="text-sm text-slate-600">
+                  Tell us what you need. Our team will help you with the right shipping 
+                  solution and customised rates.
+                </p>
               </div>
 
               <QuoteForm
                 fields={[
-                  { name: 'name', label: 'Your Name', placeholder: 'Enter your name', required: true },
-                  { name: 'email', label: 'Email Address', placeholder: 'Enter your email', required: true, type: 'email', inputMode: 'email' },
-                  { name: 'phone', label: 'Phone Number', placeholder: 'Enter phone number', type: 'tel', inputMode: 'tel', full: true },
-                  { name: 'message', label: 'Your Message', placeholder: 'Enter your message or shipping requirements', required: true, multiline: true, full: true },
-                ]}
+                  {
+  name: 'shippingService',
+  label: 'What type of shipping service are you looking for?',
+  required: true,
+  fieldType: 'radio',
+  options: [
+    {
+      label: 'Domestic Shipping',
+      value: 'domestic',
+      description: 'Within India',
+    },
+    {
+      label: 'International Shipping',
+      value: 'international',
+      description: 'Worldwide delivery',
+    },
+    {
+      label: 'B2B / Bulk Shipping',
+      value: 'b2b',
+      description: 'Heavy & bulk cargo',
+    },
+    {
+      label: 'Home Shifting',
+      value: 'home-shifting',
+      description: 'Household goods',
+    },
+  ],
+  full: true,
+},
+                  {name: 'name',label: 'Full Name',placeholder: 'Enter your full name',required: true,sectionTitle: 'Contact Information',full: true,},
+                  { name: 'phone', label: 'Mobile Number', placeholder: 'Enter your mobile number', type: 'tel', inputMode: 'tel', required: true },
+                  { name: 'email', label: 'Business Email Address', placeholder: 'Enter your business email', required: true, type: 'email', inputMode: 'email' },
+                  {name: 'existingWebsite',label: 'Do you have an existing website?',required: true,fieldType: 'radio',options: [{ label: 'Yes', value: 'yes' },{ label: 'No', value: 'no' },],full: true,},
+                  {name: 'internationalPickup',label: 'Pickup City / Pincode in India',placeholder: 'Enter pickup city or pincode',required: true,type: 'text',sectionTitle: 'International Shipping Enquiry',sectionSubtitle: 'International Shipping Details',sectionDescription: 'Ship from India to 220+ international destinations.',showWhen: {field: 'shippingService',value: 'international',},full: true,},
+                  {name: 'destinationCountry',label: 'Destination Country',placeholder: 'Enter destination country',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'international',},},
+                  {name: 'internationalShipmentType',label: 'Type of Shipment',required: true,fieldType: 'radio',options: [{ label: 'Documents', value: 'documents' },{ label: 'Commercial Goods', value: 'commercial-goods' },{ label: 'Personal Parcel / Gifts', value: 'personal-parcel-gifts' },{ label: 'E-commerce Orders', value: 'ecommerce-orders' },{ label: 'Other', value: 'other' },],full: true,showWhen: {field: 'shippingService',value: 'international',},},
+                  {name: 'internationalShipmentWeight',label: 'Approximate Shipment Weight',placeholder: 'Enter approximate weight (e.g. 5 kg)',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'international',},},
+                  {name: 'internationalMonthlyVolume',label: 'Monthly Shipment Volume',placeholder: '100–500 shipments',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'international',},},
+                  {name: 'b2bPickupLocation',label: 'Pickup Location / Pincode',full: true,placeholder: 'Enter pickup location or pincode',required: true,type: 'text',sectionTitle: 'B2B / Bulk Cargo Enquiry',sectionSubtitle: 'B2B Shipping Requirements',showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bDeliveryLocation',label: 'Delivery Location / Pincode',placeholder: 'Enter delivery location or pincode',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bCargoWeight',label: 'Average Cargo Weight',placeholder: 'Enter average cargo weight (e.g. 500 kg)',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bShipmentFrequency',label: 'Shipment Frequency',required: true,fieldType: 'radio',options: [{ label: 'Daily', value: 'daily' },{ label: 'Weekly', value: 'weekly' },{ label: 'Monthly', value: 'monthly' },{ label: 'On Demand', value: 'on-demand' },],full: true,showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bGoodsType',label: 'Type of Goods',placeholder: 'Describe the type of goods being shipped',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bTransportationMode',label: 'Required Transportation Mode',required: true,fieldType: 'radio',options: [{ label: 'Surface Transport', value: 'surface-transport' },{ label: 'Air Cargo', value: 'air-cargo' },{ label: 'Both', value: 'both' },{ label: 'Not Sure', value: 'not-sure' },],full: true,showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'movingFrom',label: 'Moving From (City / Pincode)',placeholder: 'Enter current city or pincode',full: true,required: true,type: 'text',sectionTitle: 'Home Shifting Enquiry',sectionSubtitle: 'Household Relocation Details',showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'movingTo',label: 'Moving To (City / Pincode)',placeholder: 'Enter destination city or pincode',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'shiftingType',label: 'Type of Shifting',required: true,fieldType: 'radio',options: [{ label: 'Within City', value: 'within-city' },{ label: 'Intercity', value: 'intercity' },{ label: 'Interstate', value: 'interstate' },],full: true,showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'householdSize',label: 'Size of Household',required: true,fieldType: 'radio',options: [{ label: '1 BHK', value: '1-bhk' },{ label: '2 BHK', value: '2-bhk' },{ label: '3 BHK', value: '3-bhk' },{ label: '4 BHK / Villa', value: '4-bhk-villa' },{ label: 'Few Household Items', value: 'few-items' },],full: true,showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'preferredMovingDate',label: 'Preferred Moving Date',required: false,type: 'date',showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'preferredMovingDate',label: 'Preferred Moving Date',required: false,type: 'date',showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'homeShiftingRequirements',label: 'Additional Requirements',placeholder: 'Tell us about any special packing, loading, or relocation requirements...',multiline: true,full: true,showWhen: {field: 'shippingService',value: 'home-shifting',},},
+                  {name: 'company',label: 'Business / Company Name',placeholder: 'Enter your business or company name',sectionTitle: 'Additional Contact Details',},
+                  {name: 'additionalRequirements',label: 'Additional Requirements',placeholder: 'Tell us about any additional shipping requirements...',multiline: true,full: true,},
+                  {name: 'pickupPincode',label: 'Pickup Pincode',placeholder: 'Enter 6-digit pickup pincode',required: true,full: true,type: 'text',inputMode: 'numeric',sectionTitle: 'Domestic Shipping Details',showWhen: {field: 'shippingService',value: 'domestic',},},
+                  {name: 'deliveryCoverage',label: 'Delivery Coverage',required: true,fieldType: 'radio',options: [{ label: 'Within City', value: 'within-city' },{ label: 'Within State', value: 'within-state' },{ label: 'Pan India', value: 'pan-india' },],full: true,showWhen: {field: 'shippingService',value: 'domestic',},},
+                  {name: 'monthlyShipmentVolume',label: 'Monthly Shipment Volume',placeholder: '100–500 shipments',required: true,type: 'text',inputMode: 'text',showWhen: {field: 'shippingService',value: 'domestic',},},
+                  {name: 'codRequired',label: 'Do you require COD?',required: true,fieldType: 'radio',options: [{ label: 'Yes', value: 'yes' },{ label: 'No', value: 'no' },],full: true,showWhen: {field: 'shippingService',value: 'domestic',},},
+                  {name: 'shipmentType',label: 'Shipment Type',required: true,fieldType: 'radio',options: [{ label: 'E-commerce Parcels', value: 'ecommerce-parcels' },{ label: 'Documents', value: 'documents' },{ label: 'Other Goods', value: 'other-goods' },],full: true,showWhen: {field: 'shippingService',value: 'domestic',},},
+                  
+                  ]}
                 submitLabel="Send Message"
                 layout="stack"
                 confirmationMessage="Message received! Our Indore support desk will contact you shortly."
