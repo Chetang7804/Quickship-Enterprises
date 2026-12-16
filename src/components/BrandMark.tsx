@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Package } from 'lucide-react';
+import quickShipLogo from '../assets/images/quickship-logo.jpeg';
 
 export function QuickShipLogo({
   dark = false,
@@ -10,45 +11,26 @@ export function QuickShipLogo({
 }) {
   return (
     <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0">
-      <span
-        className={`inline-flex h-9 w-9 items-center justify-center rounded-xl ${
-          dark
-            ? 'bg-violet-500/20 border border-violet-400/30 text-white'
-            : 'bg-gradient-to-br from-violet-700 to-purple-600 text-white shadow-sm shadow-violet-900/15'
-        }`}
-      >
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M3 8l9-4.5L21 8v9l-9 4.5L3 17z"
-            stroke="currentColor"
-            strokeWidth="1.9"
-            strokeLinejoin="round"
-          />
-          <path
-            d="M3 8l9 4.5L21 8M12 12.5v9"
-            stroke={dark ? '#DDD6FE' : '#FDE68A'}
-            strokeWidth="1.9"
-            strokeLinejoin="round"
-          />
-        </svg>
-      </span>
+      {/* Company Logo */}
+      <img
+        src={quickShipLogo}
+        alt="QuickShip Logo"
+        className="h-10 w-10 object-contain rounded-lg"
+      />
+
+      {/* Company Name */}
       <span className="flex flex-col leading-none">
         <span
           className={`font-display text-lg font-extrabold tracking-tight ${
-            dark ? 'text-white' : 'text-[#1E0B3B]'
+            dark ? 'text-white' : 'text-black'
           }`}
         >
           QuickShip{' '}
-          <span className={dark ? 'text-violet-300 font-semibold' : 'text-violet-700 font-semibold'}>
+          <span className="text-violet-700 font-semibold">
             Enterprises
           </span>
         </span>
+
         {!compact && (
           <span
             className={`text-[11px] font-medium tracking-wide mt-0.5 ${

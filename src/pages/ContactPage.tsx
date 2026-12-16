@@ -79,7 +79,7 @@ export function ContactPage({ onNavigate }: ContactPageProps) {
   fieldType: 'radio',
   options: [
     {
-      label: 'Domestic Shipping',
+      label: 'Domestic Courier Services',
       value: 'domestic',
       description: 'Within India',
     },
@@ -89,7 +89,7 @@ export function ContactPage({ onNavigate }: ContactPageProps) {
       description: 'Worldwide delivery',
     },
     {
-      label: 'B2B / Bulk Shipping',
+      label: 'B2B Courier Services',
       value: 'b2b',
       description: 'Heavy & bulk cargo',
     },
@@ -115,7 +115,7 @@ export function ContactPage({ onNavigate }: ContactPageProps) {
                   {name: 'b2bCargoWeight',label: 'Average Cargo Weight',placeholder: 'Enter average cargo weight (e.g. 500 kg)',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'b2b',},},
                   {name: 'b2bShipmentFrequency',label: 'Shipment Frequency',required: true,fieldType: 'radio',options: [{ label: 'Daily', value: 'daily' },{ label: 'Weekly', value: 'weekly' },{ label: 'Monthly', value: 'monthly' },{ label: 'On Demand', value: 'on-demand' },],full: true,showWhen: {field: 'shippingService',value: 'b2b',},},
                   {name: 'b2bGoodsType',label: 'Type of Goods',placeholder: 'Describe the type of goods being shipped',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'b2b',},},
-                  {name: 'b2bTransportationMode',label: 'Required Transportation Mode',required: true,fieldType: 'radio',options: [{ label: 'Surface Transport', value: 'surface-transport' },{ label: 'Air Cargo', value: 'air-cargo' },{ label: 'Both', value: 'both' },{ label: 'Not Sure', value: 'not-sure' },],full: true,showWhen: {field: 'shippingService',value: 'b2b',},},
+                  {name: 'b2bTransportationMode',label: 'Required Transportation Mode',required: true,fieldType: 'radio',options: [{ label: 'E-commerce Shipping', value: 'surface-transport' },{ label: 'Air Cargo', value: 'air-cargo' },{ label: 'Both', value: 'both' },{ label: 'Not Sure', value: 'not-sure' },],full: true,showWhen: {field: 'shippingService',value: 'b2b',},},
                   {name: 'movingFrom',label: 'Moving From (City / Pincode)',placeholder: 'Enter current city or pincode',full: true,required: true,type: 'text',sectionTitle: 'Home Shifting Enquiry',sectionSubtitle: 'Household Relocation Details',showWhen: {field: 'shippingService',value: 'home-shifting',},},
                   {name: 'movingTo',label: 'Moving To (City / Pincode)',placeholder: 'Enter destination city or pincode',required: true,type: 'text',showWhen: {field: 'shippingService',value: 'home-shifting',},},
                   {name: 'shiftingType',label: 'Type of Shifting',required: true,fieldType: 'radio',options: [{ label: 'Within City', value: 'within-city' },{ label: 'Intercity', value: 'intercity' },{ label: 'Interstate', value: 'interstate' },],full: true,showWhen: {field: 'shippingService',value: 'home-shifting',},},

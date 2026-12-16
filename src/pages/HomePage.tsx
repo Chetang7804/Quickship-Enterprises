@@ -61,7 +61,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="absolute inset-0">
           <SmartImage
             src={IMAGES.heroFleet}
-            alt="QuickShip Enterprises air, sea, and road freight network"
+            alt="QuickShip Enterprises courier and logistics services"
             className="h-full w-full object-cover object-right"
             fallbackLabel="Global & Domestic Fleet Network"
           />
@@ -78,7 +78,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-24 lg:pt-20 lg:pb-28">
           <div className="max-w-2xl space-y-6">
             <div className="flex items-center gap-2 text-xs font-semibold text-violet-700 tracking-wide">
-              <span>Domestic Shipping</span>
+              <span>Domestic Courier Services</span>
               <span aria-hidden="true">·</span>
               <span>International Shipping</span>
               <span aria-hidden="true">·</span>
@@ -243,7 +243,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <SmartImage
                 src={IMAGES.oceanCargo}
                 alt="International ocean and air cargo shipping"
-                fallbackLabel="220+ Countries Global Network"
+                fallbackLabel="International Shipping Solutions"
               />
             </div>
           </div>
@@ -290,7 +290,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <SmartImage
                 src={IMAGES.warehouseTeam}
                 alt="QuickShip Enterprises fulfillment center operations"
-                fallbackLabel="Certified Logistics Infrastructure"
+                fallbackLabel="QuickShip Courier and Logistics Services"
               />
             </div>
           </div>
@@ -379,8 +379,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <div className="rounded-2xl overflow-hidden border border-violet-100 aspect-[4/3]">
                 <SmartImage
                   src={IMAGES.airFreight}
-                  alt="Automated non-delivery resolution and air logistics"
-                  fallbackLabel="Automated NDR Resolution"
+                  alt="NDR management and courier logistics services"
+                  fallbackLabel="NDR Management and Follow-ups"
                 />
               </div>
             </div>
@@ -567,11 +567,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <div className="rounded-2xl border border-violet-100 bg-[#F7F4FF] p-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <h3 className="font-display text-sm font-bold text-[#1E0B3B]">
+                  <h3 className="font-display text-xl sm:text-2xl font-extrabold text-[#1E0B3B]">
                     Trusted Carrier Network
                   </h3>
                   <p className="text-xs text-slate-600 mt-0.5">
-                    Compare rates &amp; transit times across leading courier partners
+                    Our courier partners support a range of domestic and international shipping requirements.
                   </p>
                 </div>
                 
@@ -606,7 +606,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 Don&apos;t Know What To Start With?
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#1E0B3B]">
-                Get A Solutions For All delivery Services
+                Courier and Logistics Solutions for Every Need
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-1">
                 <div className="space-y-1">

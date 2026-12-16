@@ -26,6 +26,14 @@ export const IMAGES = {
   heroAbout: '/src/assets/images/hero_about_facility_1797246871369.jpg',
   heroShop: '/src/assets/images/hero_shop_dispatch_1797246871928.jpg',
   heroLegal: '/src/assets/images/hero_legal_compliance_1797246872439.jpg',
+  orderFulfilment: '/src/assets/images/order-fulfilment.jpeg',
+  packagingServices: '/src/assets/images/packaging-services.jpeg',
+  ecommerceShipping: '/src/assets/images/e-commerces_shipping.jpeg',
+  b2bCourierServices: '/src/assets/images/b2b-courier-service.webp',
+  cod: '/src/assets/images/cod.webp',
+  ndrManagement: '/src/assets/images/ndr-management.webp',
+  packerAndMovers: '/src/assets/images/packer-and-movers.webp',
+  returnPickup: '/src/assets/images/return-pickup.webp',
 } as const;
 
 export const SITE_INFO = {
@@ -33,13 +41,13 @@ export const SITE_INFO = {
   shortName: 'Quick Ship',
   tagline: 'Hassle Free Shipping',
   phone: '7697414880',
-  email: 'enterprisesquickship@gmail.com',
+  email: 'support@quickshipenterprises.com',
   address: 'Quickship Enterprises, 656 Lig Sector -B, Indore, Madhya Pradesh, 452001',
-  contactAddressLine1: 'Indore, Madhya Pradesh Quickship Enterprises',
-  contactAddressLine2: '656 Lig Sector -B, Scheme No 71, Indore, Madhya Pradesh, 452001',
-  hours: 'Mon - Sat: 09am - 08pm',
-  facebook: 'https://www.facebook.com/share/17u9zaBLf7/',
-  instagram: 'https://www.instagram.com/delhiveryfranchise/',
+  contactAddressLine1: 'Quickship Enterprises, 656 Lig Sector -B, Indore, Madhya Pradesh, 452001',
+  contactAddressLine2: 'Quickship Enterprises, 656 Lig Sector -B, Indore, Madhya Pradesh, 452001',
+  hours: 'Mon - Sat: 10:00 AM to 6:00 PM',
+  facebook: 'https://www.facebook.com/share/1DEjur2YHi/',
+  instagram: 'https://www.instagram.com/quickshipinternationalcourier?gwpx=MTJoZGdoMGVmZ3BubA==',
   whatsapp: 'https://wa.me/917697414880',
 };
 
@@ -61,53 +69,60 @@ export const POLICY_LINKS: { label: string; to: PageRoute }[] = [
 ];
 
 export const FOOTER_DESCRIPTION =
-  'Quick Ship is a leading provider of e-commerce fulfillment solutions, specializing in order fulfillment, package delivery management, and tracking services';
+  'Quick Ship Enterprises provides courier, shipping and logistics solutions for individuals, online sellers and businesses, including domestic and international shipping, B2B transportation, order fulfilment and reverse pickup services.';
 
 export const FOOTER_SERVICES = [
-  'Order Fulfillment',
-  'Package Delivery Management',
-  'Tracking Solutions',
+  'Domestic Courier Services',
+  'International Courier Services',
+  'B2B Courier Services',
+  'E-commerce Shipping',
+  'Order Fulfilment Services',
+  'COD Remittance / Early COD',
+  'NDR Management and Follow-ups',
+  'Packaging Services',
+  'Packers & Movers',
+  'Reverse Pickup Services',
 ];
 
 export const HERO_QUICK_SERVICES = [
   {
     id: 'domestic',
-    title: 'Domestic Shipping',
-    subtitle: 'Fast & Affordable',
+    title: 'Domestic Courier Services',
+    subtitle: 'Pan-India Delivery',
     icon: 'globe',
     route: '/services' as PageRoute,
   },
   {
     id: 'international',
-    title: 'International Shipping',
-    subtitle: 'Worldwide Reach',
+    title: 'International Courier Services',
+    subtitle: '220+ Countries',
     icon: 'plane',
     route: '/services' as PageRoute,
   },
   {
-    id: 'air',
-    title: 'Air Freight',
-    subtitle: 'Speedy Air Cargo',
-    icon: 'zap',
-    route: '/services' as PageRoute,
-  },
-  {
-    id: 'surface',
-    title: 'Surface Transport',
-    subtitle: 'Cost-Effective',
-    icon: 'truck',
-    route: '/services' as PageRoute,
-  },
-  {
-    id: 'bulk',
-    title: 'Bulk Shipping',
-    subtitle: 'For Businesses',
+    id: 'b2b',
+    title: 'B2B Courier Services',
+    subtitle: 'Bulk Shipments',
     icon: 'warehouse',
     route: '/services' as PageRoute,
   },
   {
+    id: 'ecommerce',
+    title: 'E-commerce Shipping',
+    subtitle: 'For Online Sellers',
+    icon: 'truck',
+    route: '/services' as PageRoute,
+  },
+  {
+    id: 'fulfilment',
+    title: 'Order Fulfilment Services',
+    subtitle: 'Processing & Dispatch',
+    icon: 'package',
+    route: '/services' as PageRoute,
+  },
+  {
     id: 'reverse',
-    title: 'Reverse Logistics',
+    title: 'Reverse Pickup Services',
     subtitle: 'Easy Returns',
     icon: 'refresh',
     route: '/services' as PageRoute,
@@ -115,26 +130,26 @@ export const HERO_QUICK_SERVICES = [
 ];
 
 export const INTERNATIONAL_SHIPPING = {
-  kicker: 'International Shipping Services',
+  kicker: 'International Courier Services',
   title: 'International Shipping Made Easy',
-  text: 'At Quickship Enterprises, we make international shipping fast, reliable, and hassle-free for businesses and individuals. Whether you’re shipping products overseas or expanding into global markets, our services are designed for smooth, transparent, and dependable delivery.',
+  text: 'Quick Ship Enterprises provides international courier solutions for individuals and businesses. We support cross-border parcel shipping with shipment processing, tracking assistance and coordination throughout the shipping process.',
   points: [
-    'International Shipping starts from ₹300 per kg*',
-    'Reliable global delivery',
-    'Fast processing & tracking',
-    'Complete support at every step',
+  'International parcel shipping solutions',
+  'Support for cross-border shipments',
+  'Shipment processing and tracking assistance',
+  'International shipping coordination',
   ],
 };
 
 export const KEY_ADVANTAGES = {
   kicker: 'Our Offerings',
   title: 'Key Advantages That Make Us Different',
-  text: 'At Quick Ship Enterprises, we provide reliable and cost-effective courier solutions tailored for e-commerce sellers and businesses of all sizes.',
+  text: 'Shipping options and pricing details based on shipment requirements.',
   items: [
     {
       icon: 'zap',
       title: 'Swift Deliveries',
-      text: 'Fast and secure shipping to ensure on-time deliveries.',
+      text: 'Courier and shipping solutions designed to support different delivery requirements.',
     },
     {
       icon: 'pin',
@@ -148,8 +163,8 @@ export const KEY_ADVANTAGES = {
     },
     {
       icon: 'map',
-      title: 'Extensive Coverage',
-      text: 'Nationwide service across 29,000+ pin codes.',
+      title: 'Shipping Coverage',
+      text: 'Courier and shipping solutions for different locations and delivery requirements.',
     },
   ],
 };
@@ -157,28 +172,70 @@ export const KEY_ADVANTAGES = {
 export const ABOUT_ENTERPRISE = {
   kicker: 'About Quickship Enterprises',
   title: "Elevate Your Business with Quick Ship's Lightning-Fast Deliveries",
-  text: 'Quick Ship is a leading e-commerce delivery solution dedicated to simplifying and streamlining your shipping experience. With our extensive network of carriers and cutting-edge technology, we ensure that your parcels reach their destinations swiftly, securely, and affordably.',
+  text: 'Quick Ship Enterprises provides comprehensive logistics and courier solutions for individuals, online sellers and businesses. From domestic and international courier services to B2B shipping, order fulfilment, COD remittance, NDR management, packaging, relocation and reverse pickups, we help simplify shipping and transportation requirements.',
   badge: 'Certified Company',
   tabs: [
-    {
-      id: 'Domestic Shipping',
-      label: 'Domestic Shipping',
-      detail:
-        'Pan-India coverage across 29,000+ pin codes with automated carrier allocation, COD remittance, and doorstep pickup.',
-    },
-    {
-      id: 'Global Shipping',
-      label: 'Global Shipping',
-      detail:
-        'Seamless cross-border logistics across 220+ countries starting from ₹300 per kg* with end-to-end customs support.',
-    },
-    {
-      id: 'B to B Shipping',
-      label: 'B to B Shipping',
-      detail:
-        'Heavy cargo, palletized freight, and multi-box B2B dispatches engineered for lower per-kg cost and SLA predictability.',
-    },
-  ],
+  {
+    id: 'domestic',
+    label: 'Domestic Courier Services',
+    detail:
+      'Pan-India courier services for reliable parcel pickup and delivery across India.',
+  },
+  {
+    id: 'international',
+    label: 'International Courier Services',
+    detail:
+      'Worldwide courier services connecting businesses and individuals with 220+ countries.',
+  },
+  {
+    id: 'b2b',
+    label: 'B2B Courier Services',
+    detail:
+      'Bulk shipment and commercial goods transportation solutions for businesses.',
+  },
+  {
+    id: 'ecommerce',
+    label: 'E-commerce Shipping',
+    detail:
+      'Shipping solutions designed for online sellers and marketplaces.',
+  },
+  {
+    id: 'fulfilment',
+    label: 'Order Fulfilment Services',
+    detail:
+      'Order processing, dispatch and shipping coordination for businesses.',
+  },
+  {
+    id: 'cod',
+    label: 'COD Remittance / Early COD',
+    detail:
+      'Cash on Delivery collection and remittance services for businesses.',
+  },
+  {
+    id: 'ndr',
+    label: 'NDR Management and Follow-ups',
+    detail:
+      'Non-Delivery Report management, customer follow-ups and delivery reattempt coordination.',
+  },
+  {
+    id: 'packaging',
+    label: 'Packaging Services',
+    detail:
+      'Parcel packaging and shipment preparation before dispatch.',
+  },
+  {
+    id: 'packers-movers',
+    label: 'Packers & Movers',
+    detail:
+      'Household shifting, office relocation and goods transportation services.',
+  },
+  {
+    id: 'reverse',
+    label: 'Reverse Pickup Services',
+    detail:
+      'Return pickup and reverse logistics management for shipments.',
+  },
+],
 };
 
 export const STATS = [
@@ -189,9 +246,9 @@ export const STATS = [
 ];
 
 export const AUTO_NDR = {
-  title: 'Auto NDR Followups',
-  sub: "Never Miss a Beat with Quick Ship's Automated Non-Delivery Resolution",
-  text: 'Quick Ship Enterprises helps simplify your e-commerce deliveries with smart and reliable solutions. Get in touch with us to learn how we can support your business growth. Trust Quick Ship for smooth shipping that helps your business move forward.',
+  title: 'NDR Management and Follow-ups',
+  sub: 'NDR management, customer follow-ups and reattempt coordination to help manage non-delivery cases.',
+  text: 'Manage non-delivery cases with NDR follow-ups, customer communication and delivery reattempt coordination. Contact our team to learn more about our NDR management services.',
 };
 
 export const DATA_POWER = {
@@ -240,7 +297,7 @@ export const ONBOARDING_STEPS = {
     },
     {
       title: 'Start Shipping',
-      text: 'Begin shipping your parcels hassle-free to over 29,000 pin codes & 220 countries with our leading carrier network.',
+      text: 'Start shipping your parcels with Quick Ship and manage your delivery requirements through our shipping solutions.',
     },
     {
       title: 'Track Shipments',
@@ -248,15 +305,15 @@ export const ONBOARDING_STEPS = {
     },
     {
       title: 'Enjoy Support',
-      text: 'Our dedicated support team is available 24/7 to assist you with any queries or concerns.',
+      text: 'Contact our team for assistance with your courier, shipping and delivery requirements.',
     },
   ],
 };
 
 export const EARLY_COD = {
   kicker: 'Unleash Unrestricted Cash Flow',
-  title: "We don't make you wait for your money !!",
-  sub: 'Get faster COD remittances with Quick Ship’s Early COD feature.',
+  title: 'COD Remittance Options for Businesses',
+  sub: 'COD remittance options to support businesses in managing their cash flow.',
   benefits: [
     'Maintain smooth cash flow',
     'Reinvest faster in your business',
@@ -266,8 +323,8 @@ export const EARLY_COD = {
 };
 
 export const TESTIMONIALS = {
-  headline: 'We Are Business Who Cares, And it Shows',
-  strip: 'OVER 540 “5 STARS” REVIEWS AND CLIMBING',
+  headline: 'Logistics Solutions Built Around Your Business',
+  strip: 'We provide courier and logistics solutions for domestic, international and business shipping needs.',
   google: 'Rate Us on Google',
   count: '1,248 reviews',
   title: 'People Say The Nicest Things',
@@ -299,20 +356,20 @@ export const TESTIMONIALS = {
 
 export const ABOUT_PAGE = {
   company:
-    "We're passionate about providing an exceptional shopping experience for each and every visitor. We strive to make your online shopping experience enjoyable and hassle-free. At Quick Shipping, we prioritize not only speed but also reliability, ensuring that each purchase arrives promptly and in pristine condition. Trust Quick Shipping to be your trusted partner in online retail, where every click brings you closer to satisfaction and convenience.",
+  'Quick Ship Enterprises is focused on providing courier, shipping and logistics solutions for individuals and businesses. Our services include domestic and international courier services, B2B transportation, e-commerce shipping, order fulfilment, COD remittance, NDR management, packaging, relocation and reverse pickups.',
   mission:
-    'Our mission is simple: to redefine the online shopping experience by providing unparalleled convenience and efficiency. We understand that in today\'s fast-paced world, time is of the essence, which is why we are dedicated to delivering an exceptional level of service that prioritizes speed and reliability.',
+  'Our mission is to provide practical courier, shipping and logistics solutions that help individuals and businesses manage their transportation and delivery requirements.',
   vision:
-    'Our vision is to revolutionize the e-commerce landscape by setting a new standard of speed, efficiency, and reliability in product delivery. We envision a future where customers can shop with confidence, knowing that their orders will arrive swiftly and seamlessly, no matter where they are located.',
+  'Our vision is to make courier and logistics services easier to access and manage by providing practical shipping and transportation solutions for individuals and businesses.',
   values:
-    'Integrity, Innovation, Customer First — transparent billing, automated NDR resolution, and dedicated support at every step of fulfillment.',
-  reliableTitle: "India's most reliable and affordable ECommerce Shipping.",
+  'Integrity, customer focus and continuous improvement guide the way we approach courier, shipping and logistics services.',
+  reliableTitle: 'Complete Courier and Logistics Solutions for Businesses.',
   reliableText:
-    'Our dedication to transparency, efficiency, and affordability has earned us the trust and loyalty of countless customers across the nation. As we continue to innovate and expand our offerings, we remain steadfast in our commitment to being India’s most reliable and affordable e-commerce shipping partner, empowering businesses to thrive in the digital age.',
+  'Quick Ship Enterprises offers courier, shipping and logistics solutions for individuals and businesses. Our services cover domestic and international shipping, bulk transportation, order fulfilment, COD remittance, NDR management, packaging, relocation and reverse pickups.',
   features: [
     {
       title: 'Daily COD remittance',
-      text: 'Scale your business rapidly by receiving payments from your COD orders within 2 days of delivery',
+      text: 'COD collection and remittance support for eligible shipments.',
     },
     {
       title: 'QuickShip Connect',
@@ -325,62 +382,100 @@ export const ABOUT_PAGE = {
   ],
 };
 
+
 export const SERVICE_CARDS = [
   {
     id: 'domestic-courier',
-    title: 'Domestic Courier',
-    subtitle: 'Fast & Reliable Delivery',
+    title: 'Domestic Courier Services',
+    subtitle: 'Pan-India Shipping and Delivery',
     description:
-      'Door-to-door express parcel delivery across 29,000+ Indian pin codes with real-time tracking and automated NDR followups.',
+      'Reliable domestic courier services for shipping parcels across India with convenient delivery solutions.',
     image: IMAGES.expressTruck,
-    highlights: ['29,000+ pin codes', 'Prepaid & COD supported', 'Automated pickup scheduling'],
+    highlights: ['Pan-India shipping', 'Domestic parcel delivery', 'Shipping support'],
   },
   {
-    id: 'international-shipping',
-    title: 'International Shipping',
-    subtitle: 'Worldwide Reach',
+    id: 'international-courier',
+    title: 'International Courier Services',
+    subtitle: 'Worldwide Shipping',
     description:
-      'International shipping starts from ₹300 per kg* across 220+ countries with reliable customs clearance and complete tracking.',
+      'International courier services connecting India with more than 220 countries for reliable worldwide shipping.',
     image: IMAGES.oceanCargo,
-    highlights: ['Starts from ₹300 per kg*', '220+ countries covered', 'Export documentation support'],
+    highlights: ['220+ countries', 'Worldwide parcel shipping', 'International delivery support'],
   },
   {
-    id: 'air-freight',
-    title: 'Air Freight',
-    subtitle: 'Speedy Air Cargo',
+    id: 'b2b-courier',
+    title: 'B2B Courier Services',
+    subtitle: 'Bulk and Commercial Shipments',
     description:
-      'Priority air cargo transit for time-critical e-commerce orders and commercial shipments needing next-day or 48-hour delivery.',
-    image: IMAGES.airFreight,
-    highlights: ['1–2 day metro transit', 'Priority airline uplift', 'High-value cargo care'],
+      'Transportation solutions for businesses requiring bulk shipments and commercial goods movement.',
+    image: IMAGES.b2bCourierServices,
+    highlights: ['Bulk shipments', 'Commercial goods transportation', 'Business shipping support'],
   },
   {
-    id: 'surface-transport',
-    title: 'Surface Transport',
-    subtitle: 'Cost Effective Transport',
+    id: 'ecommerce-shipping',
+    title: 'E-commerce Shipping',
+    subtitle: 'Shipping for Online Sellers',
     description:
-      'Economical line-haul trucking routes engineered to keep per-kg shipping rates low for heavier parcels and regional deliveries.',
-    image: IMAGES.heroFleet,
-    highlights: ['Best per-kg surface rates', 'Pan-India line haul', 'Zero hidden surcharges'],
+      'Shipping solutions designed for online sellers and marketplaces to manage their customer deliveries.',
+    image: IMAGES.ecommerceShipping,
+    highlights: ['Online seller shipping', 'Marketplace deliveries', 'Order dispatch support'],
   },
   {
-    id: 'bulk-shipping',
-    title: 'B2B / Bulk Shipping',
-    subtitle: 'For Businesses',
+    id: 'order-fulfilment',
+    title: 'Order Fulfilment Services',
+    subtitle: 'Order Processing and Dispatch',
     description:
-      'Multi-box, palletized, and warehouse-to-retail B2B distribution managed from all storage locations via QuickShip Connect.',
-    image: IMAGES.warehouseTeam,
-    highlights: ['QuickShip Connect multi-warehouse', 'Volume-based rate slabs', 'Dedicated account desk'],
+      'Order fulfilment support covering order processing, dispatch coordination and shipping management.',
+    image: IMAGES.orderFulfilment,
+    highlights: ['Order processing', 'Dispatch coordination', 'Shipping coordination'],
   },
   {
-    id: 'reverse-logistics',
-    title: 'Reverse Logistics',
-    subtitle: 'Easy Returns',
+    id: 'cod-remittance',
+    title: 'COD Remittance / Early COD',
+    subtitle: 'Faster COD Payments',
     description:
-      'Streamlined reverse pickups with quality checks and auto NDR followups that reduce RTO losses by up to 30%.',
-    image: IMAGES.reverseLogistics,
-    highlights: ['Reduce RTO losses by 30%', 'Doorstep QC verification', 'Instant return summary'],
+      'Cash on Delivery collection and remittance services to help businesses manage their COD payments.',
+    image: IMAGES.cod,
+    highlights: ['COD collection', 'COD remittance', 'Early COD services'],
+  },
+  {
+    id: 'ndr-management',
+    title: 'NDR Management and Follow-ups',
+    subtitle: 'Non-Delivery Resolution',
+    description:
+      'NDR management services including customer follow-ups and delivery reattempt coordination.',
+    image: IMAGES.ndrManagement,
+    highlights: ['NDR management', 'Customer follow-ups', 'Delivery reattempt coordination'],
+  },
+  {
+    id: 'packaging-services',
+    title: 'Packaging Services',
+    subtitle: 'Shipment Preparation',
+    description:
+      'Packaging assistance and parcel preparation to help get shipments ready for dispatch.',
+    image: IMAGES.packagingServices,
+    highlights: ['Parcel packaging', 'Shipment preparation', 'Dispatch readiness'],
+  },
+  {
+    id: 'packers-movers',
+    title: 'Packers & Movers',
+    subtitle: 'Household and Office Relocation',
+    description:
+      'Relocation and transportation services for household shifting, office relocation and goods movement.',
+    image: IMAGES.packerAndMovers,
+    highlights: ['Household shifting', 'Office relocation', 'Goods transportation'],
+  },
+  {
+    id: 'reverse-pickup',
+    title: 'Reverse Pickup Services',
+    subtitle: 'Returns and Reverse Logistics',
+    description:
+      'Reverse pickup services for managing customer returns and coordinating reverse logistics.',
+    image: IMAGES.returnPickup,
+    highlights: ['Return pickups', 'Reverse shipments', 'Reverse logistics management'],
   },
 ];
+
 
 export const PARTNER_COURIERS = [
   { name: 'Delhivery' },

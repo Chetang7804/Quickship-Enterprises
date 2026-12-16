@@ -57,7 +57,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
               Comprehensive Logistics Solutions
             </h1>
             <p className="text-base sm:text-lg text-slate-700 max-w-xl">
-              From local deliveries to global shipments, we move what matters across 29,000+ pin codes and 220 countries.
+              Explore courier and logistics services for domestic shipping, international shipments and business delivery requirements.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <button
@@ -90,7 +90,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
                 Our Services
               </h2>
               <p className="text-sm text-slate-600 mt-1">
-                Select any service to inspect coverage, speed, and SLA highlights.
+                Explore our courier, shipping and logistics services for different business and delivery requirements.
               </p>
             </div>
             <button
@@ -98,7 +98,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
               onClick={() => onNavigate('/rate-calculator')}
               className="text-sm font-semibold text-violet-700 hover:text-violet-900 inline-flex items-center gap-1.5 cursor-pointer"
             >
-              <span>Compare Courier Rates</span>
+              <span>Calculate Shipping Rates</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
@@ -125,7 +125,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
                             <RefreshCw className="h-7 w-7" />
                           </div>
                           <span className="font-display text-sm font-bold text-violet-950">
-                            Automated Return Pickups
+                            Reverse Pickup Services
                           </span>
                         </div>
                       )}
@@ -194,9 +194,9 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
                 <Zap className="h-5 w-5" />
               </div>
               <h3 className="font-display text-base font-bold text-[#1E0B3B]">
-                Fast Delivery
+                Courier Solutions
               </h3>
-              <p className="text-xs text-slate-600">On Time Always</p>
+              <p className="text-xs text-slate-600">For Different Delivery Requirements</p>
             </div>
             <div className="rounded-2xl border border-violet-100 bg-white p-6 text-center space-y-2">
               <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
@@ -212,18 +212,18 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
                 <Globe className="h-5 w-5" />
               </div>
               <h3 className="font-display text-base font-bold text-[#1E0B3B]">
-                Global Coverage
+                Shipping Assistance
               </h3>
-              <p className="text-xs text-slate-600">Across 220+ Countries</p>
+              <p className="text-xs text-slate-600">Get Support With Your Shipping Enquiries</p>
             </div>
             <div className="rounded-2xl border border-violet-100 bg-white p-6 text-center space-y-2">
               <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
                 <Headphones className="h-5 w-5" />
               </div>
               <h3 className="font-display text-base font-bold text-[#1E0B3B]">
-                24/7 Support
+                Customer Assistance
               </h3>
-              <p className="text-xs text-slate-600">Always Here</p>
+              <p className="text-xs text-slate-600">Contact Our Team for Assistance</p>
             </div>
           </div>
 

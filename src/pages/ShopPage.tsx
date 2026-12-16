@@ -42,7 +42,7 @@ const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'standard-within-city-180',
     name: 'Standard Delivery Service (Within City)',
-    category: 'Domestic Courier',
+    category: 'Domestic Courier Services',
     price: 180,
     deliveryEta: '3–5 business days',
     weightLimit: 'Up to 5 kg (Within city)',
@@ -55,7 +55,7 @@ const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'standard-delivery-500',
     name: 'Standard Delivery Service',
-    category: 'Domestic Courier',
+    category: 'Domestic Courier Services',
     price: 500,
     deliveryEta: '3–5 business days',
     weightLimit: 'Up to 5 kg',

@@ -254,7 +254,7 @@ const POLICY_CONTENT: Record<PolicySlug, PolicyDoc> = {
         bullets: [
           {
             label: 'Initiate a Return',
-            text: 'To initiate a return, please contact our customer service team at 7697414880 or enterprisesquickship@gmail.com with your order details and the reason for the return.',
+            text: 'To initiate a return, please contact our customer service team at 7697414880 or support@quickshipenterprises.com with your order details and the reason for the return.',
           },
           {
             label: 'Return Authorization',
@@ -296,7 +296,7 @@ const POLICY_CONTENT: Record<PolicySlug, PolicyDoc> = {
           },
           {
             label: 'Refund Request & Approval',
-            text: 'Contact our customer service team at 7697414880 or enterprisesquickship@gmail.com with your order details. Once approved, you will receive a confirmation email detailing the refund amount and processing time.',
+            text: 'Contact our customer service team at 7697414880 or support@quickshipenterprises.com with your order details. Once approved, you will receive a confirmation email detailing the refund amount and processing time.',
           },
           {
             label: 'Processing Time',
